@@ -189,7 +189,7 @@
     透镜最后一次使用的旋转矩阵
 
 * 方法methods
-  * .rotate( [matrix](#matrix) ) : undefined
+  * .rotate( rotateMatrix : [matrix](#matrix) ) : undefined
 
     设置透镜的旋转矩阵并执行此旋转行为
   * .effect( line : [_Line](#_Line) ) : Array
