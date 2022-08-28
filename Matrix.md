@@ -27,7 +27,7 @@
 
 ---
 
-#matrix
+# matrix
 实矩阵，真实存储形式是一个二维数组
 
 * 构造函数constructor
