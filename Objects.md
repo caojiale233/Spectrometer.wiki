@@ -3,9 +3,9 @@
 
 * 构造函数constructor
 
-  * _Point( x : Number\_or\_[matrix](#matrix) , y : Number , z : Number )
+  * _Point( x : Number\_or\_[matrix](Matrix#matrix) , y : Number , z : Number )
 
-    x - (必选参数) 点的x坐标或点对应的[列向量](#matrix)
+    x - (必选参数) 点的x坐标或点对应的[列向量](Matrix#matrix)
 
     y - (可选参数) 点的y坐标，当x为Number时为必选，x为matrix时自动忽略
 
@@ -29,7 +29,7 @@
   * .toArray() : Array
 
     将点转变为数组[x, y, z]
-  * .toMatrix() : [matrix](#matrix)
+  * .toMatrix() : [matrix](Matrix#matrix)
 
     将点坐标转变为列向量
   * .disTo() : number
@@ -41,7 +41,7 @@
   * .subtract(point : _Point) : _Point
 
     减去点point，返回一个新的点
-  * .toVectorMatrix() : [matrix](#matrix)
+  * .toVectorMatrix() : [matrix](Matrix#matrix)
 
     将点(也可以称之为矢量)转变为向量积的矩阵
     ```
@@ -80,10 +80,10 @@
   * .toCartesian( length : Number ) : [_Point](#_Point)
 
     将此方向转化为直角坐标(向量)，length为向量长度，默认值为1，即生成单位向量
-  * .rotateFromZ() : [matrix](#matrix)
+  * .rotateFromZ() : [matrix](Matrix#matrix)
 
     获取将z轴旋转到此方向的旋转矩阵，即先绕y轴旋转theta，再绕z轴旋转phi
-  * .rotateToZ() : [matrix](#matrix)
+  * .rotateToZ() : [matrix](Matrix#matrix)
 
     获取将此方向旋转到z轴的旋转矩阵，即先绕z轴旋转phi，再绕y轴旋转theta
 
@@ -184,12 +184,12 @@
   * .resultPoints : Array
 
     透镜旋转后的关键点
-  * .rotateMatrix : [matrix](#matrix)
+  * .rotateMatrix : [matrix](Matrix#matrix)
 
     透镜最后一次使用的旋转矩阵
 
 * 方法methods
-  * .rotate( rotateMatrix : [matrix](#matrix) ) : undefined
+  * .rotate( rotateMatrix : [matrix](Matrix#matrix) ) : undefined
 
     设置透镜的旋转矩阵并执行此旋转行为
   * .effect( line : [_Line](#_Line) ) : Array
