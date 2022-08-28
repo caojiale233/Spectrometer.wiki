@@ -5,7 +5,8 @@
 由于在分光计实验中，入射出射透镜的均为平行光，因此可以用三维中的线段( [_Line](https://github.com/caojiale233/Spectrometer/wiki/Objects#_Line) )来描述这些光线；
 
 ![演示图片1](https://user-images.githubusercontent.com/45928024/187063415-da010eae-9f6c-4262-9cb6-59730f257726.jpg)
-![演示图片2](https://user-images.githubusercontent.com/45928024/187063504-b196d7d6-2e25-4df7-b687-585f9a2c04de.jpg)
+![演示图片2](https://user-images.githubusercontent.com/45928024/187067015-6fa5ff0e-27d4-48de-ba81-c7e5aace729d.jpg)
+
 
 有了出入射的平行光，我们还需要设计一个模型( [_Lens](https://github.com/caojiale233/Spectrometer/wiki/Objects#_Lens) )来模拟不同的棱镜、平面镜，该算法需要输入一条光线[_Line](https://github.com/caojiale233/Spectrometer/wiki/Objects#_Line)并输出若干光线，以描述光线在棱镜内的光路以及出射光线的光路，即输出一个数组[ [_Line](https://github.com/caojiale233/Spectrometer/wiki/Objects#_Line) , [_Line](https://github.com/caojiale233/Spectrometer/wiki/Objects#_Line) , ... ]。
 
